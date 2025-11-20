@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Выбор страны и города</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <h1>Выбор страны и города</h1>
+    <select id="countrySelect">
+      <option value="" disabled selected>🌍Выберите страну</option>
+      <option value="az">🇦🇿 Азербайджан</option>
+      <option value="tr">🇹🇷 Турция</option>
+      <option value="ru">🇷🇺 Россия</option>
+      <option value="by">🇧🇾 Беларусь</option>
+      <option value="us">🇺🇸 США</option>
+      <option value="uk">🇬🇧 Великобритания</option>
+    </select>
+
+    <select id="citySelect" class="hidden">
+      <option value="" disabled selected>🏙️ Выберите город</option>
+    </select>
+    <script src="js/script.js"></script>
+  </body>
+</html>
